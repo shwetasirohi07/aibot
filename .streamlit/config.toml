@@ -1,0 +1,6 @@
+[general]
+theme.primaryColor = "#FF5733"
+theme.backgroundColor = "#0E1117"
+theme.secondaryBackgroundColor = "#262730"
+theme.textColor = "#FAFAFA"
+theme.font = "sans serif"
